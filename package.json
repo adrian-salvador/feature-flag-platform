@@ -1,0 +1,12 @@
+{
+  "name": "ff-platform",
+  "version": "0.0.1",
+  "author": "Adrian Salvador",
+  "private": true,
+  "packageManager": "pnpm@10.28.2",
+  "scripts": {
+    "dev": "pnpm -r dev",
+    "test": "pnpm -r test",
+    "build": "pnpm -r build"
+  }
+}
